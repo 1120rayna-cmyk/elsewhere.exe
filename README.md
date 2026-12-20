@@ -1,7 +1,7 @@
 # ✧ elsewhere.exe
 
 <p align="center">
-  <i>you are somewhere else now.</i>
+  you are somewhere else now.
   <br/>
   <b>welcome &lt;3</b>
 </p>
