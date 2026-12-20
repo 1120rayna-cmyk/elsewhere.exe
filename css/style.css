@@ -1,0 +1,2017 @@
+/* =========================================================
+   ELSEWHERE.EXE
+   LIQUID CHROME × COSMIC Y2K
+   Midnight space • liquid metal • holographic reflections
+========================================================= */
+
+
+/* 01. FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600;6..96,700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+
+/* 02. DESIGN SYSTEM */
+
+:root {
+    --graphite: #11131f;
+    --gunmetal: #272b3b;
+    --dark-metal: #41485d;
+    --silver: #929bb5;
+    --bright-silver: #dce5fa;
+    --white-metal: #f7f9ff;
+
+    --pink: #ff55c8;
+    --purple: #b16aff;
+    --violet: #7958ff;
+    --blue: #55baff;
+
+    --text: #f0edff;
+    --muted: #aaa9c6;
+
+    --chrome: linear-gradient(
+        115deg,
+        #171a28 0%,
+        #69718a 13%,
+        #e7ecff 25%,
+        #555e78 38%,
+        #ffffff 50%,
+        #7c86a1 63%,
+        #24293b 80%,
+        #c5cce0 100%
+    );
+
+    --holo: linear-gradient(
+        115deg,
+        #9c80ff,
+        #f18bd9,
+        #829dff,
+        #f8eaff,
+        #66d7ff,
+        #d68bc7
+    );
+
+    --pop-gradient: linear-gradient(
+        110deg,
+        #c6a5ff,
+        #ff71d2,
+        #ffffff,
+        #8b7aff,
+        #65caff,
+        #f48bdd
+    );
+}
+
+
+/* 03. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    color: var(--text);
+    overflow: hidden;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+
+/* 04. COSMIC DESKTOP */
+
+.desktop {
+    width: 100%;
+    height: 100vh;
+
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    background:
+        radial-gradient(ellipse at 15% 20%,
+            rgba(112, 57, 220, 0.28), transparent 35%),
+        radial-gradient(ellipse at 83% 18%,
+            rgba(32, 120, 255, 0.2), transparent 36%),
+        radial-gradient(ellipse at 75% 85%,
+            rgba(236, 53, 174, 0.17), transparent 35%),
+        radial-gradient(ellipse at 30% 90%,
+            rgba(85, 64, 194, 0.2), transparent 40%),
+        linear-gradient(135deg,
+            #050711,
+            #111126 38%,
+            #101a34 70%,
+            #080a18);
+}
+
+/* Floating liquid-chrome sculpture */
+
+/* =========================================
+   ELSEWHERE.EXE — LIQUID RAINBOW CHROME
+========================================= */
+
+/* =========================================
+   FLOATING LIQUID CHROME SCULPTURE
+========================================= */
+
+.desktop::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+
+    width: min(75vw, 1050px);
+    aspect-ratio: 16 / 9;
+
+    top: 5%;
+    left: 15%;
+
+    background-image: url("../assets/blob.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    opacity: 1;
+
+    pointer-events: none;
+
+    animation: blobJourney 28s ease-in-out infinite alternate;
+}
+
+@keyframes blobJourney {
+    0% {
+        transform: translate(-12vw, -4vh) rotate(-8deg) scale(1);
+    }
+
+    25% {
+        transform: translate(12vw, 10vh) rotate(5deg) scale(1.08);
+    }
+
+    50% {
+        transform: translate(25vw, 25vh) rotate(-5deg) scale(0.98);
+    }
+
+    75% {
+        transform: translate(-5vw, 35vh) rotate(8deg) scale(1.05);
+    }
+
+    100% {
+        transform: translate(-25vw, 5vh) rotate(-8deg) scale(1);
+    }
+}
+
+/* =========================================
+   STARFIELD
+========================================= */
+
+.desktop::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+
+    background-image:
+        radial-gradient(2px 2px at 8% 16%, #fff, transparent),
+        radial-gradient(1px 1px at 18% 42%, #d9caff, transparent),
+        radial-gradient(2px 2px at 34% 12%, #fff, transparent),
+        radial-gradient(1px 1px at 47% 29%, #b6caff, transparent),
+        radial-gradient(2px 2px at 61% 17%, #fff, transparent),
+        radial-gradient(1px 1px at 78% 38%, #f5caff, transparent),
+        radial-gradient(2px 2px at 91% 14%, #fff, transparent),
+        radial-gradient(1px 1px at 12% 76%, #b6caff, transparent),
+        radial-gradient(2px 2px at 45% 83%, #fff, transparent),
+        radial-gradient(1px 1px at 84% 78%, #e9caff, transparent),
+        radial-gradient(1px 1px at 70% 56%, #fff, transparent);
+
+    background-size: 450px 350px;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+
+/* 05. TOP SYSTEM BAR */
+
+.desktop-header {
+    height: 58px;
+    padding: 0 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: relative;
+    z-index: 5;
+
+    background:
+        linear-gradient(110deg,
+            #10131e,
+            #424b63 18%,
+            #bfc9df 32%,
+            #414a63 48%,
+            #e3e9f7 62%,
+            #424a62 80%,
+            #111522);
+
+    box-shadow:
+        0 5px 25px rgba(0,0,0,0.55),
+        inset 0 1px 2px rgba(255,255,255,0.8),
+        inset 0 -3px 7px rgba(0,0,0,0.55);
+}
+
+.system-name {
+    font-family: 'Audiowide', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 0 5px #fff,
+        0 0 12px #d5baff,
+        0 0 22px rgba(164,111,255,0.9);
+}
+
+.system-status {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    color: #20253a;
+    text-shadow: 0 1px 1px rgba(255,255,255,0.8);
+}
+
+
+/* 06. DESKTOP ICONS */
+
+.desktop-icons {
+    position: absolute;
+    top: 85px;
+    left: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+
+    z-index: 3;
+}
+
+.desktop-icon {
+    width: 105px;
+    padding: 10px 5px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    background: transparent;
+    border: none;
+    border-radius: 12px;
+
+    color: #fff;
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    text-shadow:
+        0 1px 4px #000,
+        0 0 10px rgba(180,150,255,0.6);
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.desktop-icon:hover {
+    background: rgba(255,255,255,0.07);
+    box-shadow: 0 0 25px rgba(166,119,255,0.2);
+    transform: translateY(-4px) scale(1.05);
+}
+
+.icon-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 58px;
+    height: 58px;
+
+    font-size: 29px;
+    border-radius: 16px;
+
+    background:
+        linear-gradient(135deg,
+            #22283a,
+            #818ca8 22%,
+            #e7edff 38%,
+            #535e7c 55%,
+            #171c2e 75%,
+            #b8c5e2);
+
+    box-shadow:
+        inset 0 2px 4px white,
+        inset 0 -5px 9px rgba(0,0,0,0.6),
+        0 7px 18px rgba(0,0,0,0.5),
+        0 0 15px rgba(155,119,255,0.2);
+}
+
+.desktop-icon:hover .icon-image {
+    box-shadow:
+        inset 0 2px 5px white,
+        0 0 18px rgba(255,79,189,0.55),
+        0 0 30px rgba(49,156,255,0.35);
+}
+
+
+/* 07. WELCOME WINDOW */
+
+.welcome-window {
+    width: min(470px, 85vw);
+
+    position: absolute;
+    top: 45%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+
+    background:
+        linear-gradient(145deg,
+            rgba(24,27,44,0.96),
+            rgba(49,42,77,0.94),
+            rgba(18,37,61,0.96));
+
+    backdrop-filter: blur(25px);
+
+    box-shadow:
+        0 22px 65px rgba(0,0,0,0.65),
+        inset 0 1px 1px rgba(255,255,255,0.3),
+        0 0 40px rgba(139,79,255,0.18);
+
+    z-index: 3;
+}
+
+
+/* 08. WINDOW TITLE BARS */
+
+.window-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 11px 15px;
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    color: #171b2d;
+
+    background:
+        linear-gradient(110deg,
+            #22283a,
+            #8793ae 16%,
+            #e9efff 30%,
+            #68738e 45%,
+            #ffffff 53%,
+            #a0abc4 70%,
+            #30384e 100%);
+
+    box-shadow:
+        inset 0 1px 2px white,
+        0 3px 10px rgba(0,0,0,0.3);
+}
+
+
+/* 09. CLOSE BUTTONS */
+
+.close-window {
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255,255,255,0.85);
+    border-radius: 7px;
+
+    background:
+        linear-gradient(145deg,
+            #ffffff 0%,
+            #cbd4e9 25%,
+            #78849f 48%,
+            #e8edff 68%,
+            #8995b0 100%);
+
+    color: #22283d;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1;
+
+    text-shadow: 0 1px 1px white;
+
+    box-shadow:
+        inset 0 1px 2px white,
+        inset 0 -2px 3px rgba(20,25,45,0.3),
+        0 2px 7px rgba(0,0,0,0.35);
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.close-window:hover {
+    color: #fff;
+
+    background:
+        linear-gradient(135deg,
+            #ff5fc9,
+            #a45bff,
+            #596bff);
+
+    box-shadow:
+        0 0 12px rgba(255,95,201,0.65),
+        inset 0 1px 2px rgba(255,255,255,0.8);
+
+    transform: scale(1.08);
+}
+
+
+/* 10. WELCOME CONTENT */
+
+.welcome-content {
+    padding: 45px 25px;
+    text-align: center;
+}
+
+.welcome-star {
+    margin-bottom: 15px;
+    font-size: 32px;
+    color: #e2d2ff;
+
+    text-shadow:
+        0 0 8px white,
+        0 0 18px #b67aff,
+        0 0 30px #7a65ff;
+}
+
+.welcome-intro {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+
+    margin-bottom: 20px;
+
+    color: #f0e7ff;
+    text-shadow: 0 0 12px rgba(192,153,255,0.35);
+}
+
+.welcome-content h1 {
+    font-family: 'Audiowide', sans-serif;
+    font-size: clamp(25px, 4vw, 38px);
+    font-weight: 400;
+    letter-spacing: 1px;
+
+    margin-bottom: 18px;
+
+    background: var(--pop-gradient);
+    background-size: 200% auto;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    filter: drop-shadow(0 2px 6px rgba(175,110,255,0.5));
+
+    /* Only the colour gradient moves. The heading stays still. */
+    animation: welcomeHologram 8s linear infinite;
+}
+
+@keyframes welcomeHologram {
+    from {
+        background-position: 0% center;
+    }
+
+    to {
+        background-position: 200% center;
+    }
+}
+
+.welcome-subtitle {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 1px;
+
+    color: #d1c8ed;
+}
+
+
+/* 11. TASKBAR */
+
+.taskbar {
+    height: 54px;
+    width: 100%;
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 0 14px;
+
+    background:
+        linear-gradient(110deg,
+            #111522,
+            #626d88 20%,
+            #dce4f5 38%,
+            #515d78 57%,
+            #e8edfa 75%,
+            #20283c);
+
+    box-shadow:
+        0 -5px 20px rgba(0,0,0,0.5),
+        inset 0 1px 3px white;
+
+    z-index: 100;
+}
+
+.start-button {
+    padding: 9px 20px;
+
+    border: none;
+    border-radius: 7px;
+
+    background:
+        linear-gradient(120deg,
+            #242b40,
+            #c4cee3 25%,
+            #ffffff 42%,
+            #777f9a 65%,
+            #30384d);
+
+    color: #20263a;
+
+    font-family: 'Audiowide', sans-serif;
+    font-size: 10px;
+
+    box-shadow:
+        inset 0 1px 3px white,
+        0 3px 8px rgba(0,0,0,0.4);
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.start-button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+.taskbar-label {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 0 5px #fff,
+        0 0 12px #d9baff,
+        0 0 22px rgba(145,104,255,0.8);
+}
+
+.taskbar-clock {
+    margin-left: auto;
+
+    padding: 8px 15px;
+
+    border: none;
+    border-radius: 6px;
+
+    background:
+        linear-gradient(120deg,
+            #252b40,
+            #c2cce1,
+            #ffffff,
+            #777f99,
+            #30384d);
+
+    box-shadow:
+        inset 0 1px 3px white,
+        0 2px 5px rgba(0,0,0,0.3);
+
+    font-size: 12px;
+    font-weight: bold;
+
+    color: #20263a;
+}
+
+
+/* 12. START MENU */
+
+.start-container {
+    position: relative;
+}
+
+.start-menu {
+    display: none;
+
+    position: absolute;
+    bottom: 55px;
+    left: 0;
+
+    width: 245px;
+    padding: 10px;
+
+    background:
+        linear-gradient(145deg,
+            #171b2d,
+            #3b365b,
+            #19263e);
+
+    border: 1px solid rgba(210,220,255,0.22);
+    border-radius: 13px;
+
+    box-shadow:
+        0 12px 35px rgba(0,0,0,0.6),
+        inset 0 1px 1px rgba(255,255,255,0.35),
+        0 0 25px rgba(151,93,255,0.2);
+
+    z-index: 1000;
+}
+
+.start-menu.active {
+    display: block;
+    animation: menuAppear 0.2s ease;
+}
+
+@keyframes menuAppear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.start-menu-header {
+    padding: 12px;
+    margin-bottom: 8px;
+
+    font-family: 'Audiowide', sans-serif;
+    font-size: 12px;
+
+    color: #fff;
+    text-shadow: 0 0 10px #bd8aff;
+}
+
+.start-menu-header span {
+    display: block;
+    margin-top: 5px;
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 10px;
+
+    color: #ff9ae3;
+}
+
+.start-menu-items {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.start-menu-items button {
+    padding: 10px;
+
+    text-align: left;
+
+    background: transparent;
+    border: none;
+    border-radius: 7px;
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+
+    color: #f0edff;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.start-menu-items button:hover {
+    background: linear-gradient(100deg, #a34bff, #ff4fbd, #319cff);
+    color: white;
+}
+
+.start-menu-footer {
+    margin-top: 10px;
+    padding: 10px 5px 3px;
+
+    text-align: center;
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 10px;
+
+    color: #c9b9ed;
+}
+
+
+/* 13. APPLICATION WINDOWS */
+
+.app-window {
+    position: absolute;
+    top: 25%;
+    left: 35%;
+
+    width: min(380px, 85vw);
+    min-height: 220px;
+
+    background:
+        linear-gradient(145deg,
+            #171a2b,
+            #292d47,
+            #18283d);
+
+    border: 1px solid rgba(210,220,255,0.2);
+    border-radius: 13px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 45px rgba(0,0,0,0.6),
+        inset 0 1px 1px rgba(255,255,255,0.2),
+        0 0 22px rgba(143,105,255,0.16);
+
+    z-index: 10;
+    touch-action: none;
+}
+
+.app-window .window-title {
+    background:
+        linear-gradient(110deg,
+            #20273a,
+            #8b96b1 22%,
+            #edf1ff 40%,
+            #68748e 60%,
+            #252c42);
+
+    cursor: grab;
+    user-select: none;
+}
+
+.app-window .window-title:active {
+    cursor: grabbing;
+}
+
+.app-content {
+    padding: 25px;
+
+    font-family: 'Space Grotesk', sans-serif;
+    color: #f1edff;
+    font-size: 14px;
+}
+
+.app-content h2 {
+    font-family: 'Audiowide', sans-serif;
+    font-size: 17px;
+
+    margin-bottom: 18px;
+    color: #e4d4ff;
+}
+
+.app-content textarea {
+    width: 100%;
+    min-height: 100px;
+
+    margin-top: 15px;
+    padding: 12px;
+
+    border: 1px solid rgba(203,213,255,0.25);
+    border-radius: 8px;
+
+    background: rgba(10,15,31,0.75);
+    color: #fff;
+
+    font-family: 'Space Grotesk', sans-serif;
+    resize: vertical;
+}
+
+.secret-button {
+    margin-top: 15px;
+    padding: 10px 17px;
+
+    border: none;
+    border-radius: 8px;
+
+    background:
+        linear-gradient(110deg,
+            #252c42,
+            #a3b0cc,
+            #f3f6ff,
+            #626f8c,
+            #252c42);
+
+    color: #20263a;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+
+    box-shadow:
+        inset 0 1px 3px white,
+        0 4px 12px rgba(0,0,0,0.4);
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.secret-button:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 0 15px rgba(180,130,255,0.5),
+        inset 0 1px 3px white;
+}
+
+
+/* 14. METALLIC STAR CURSOR */
+
+.app-window .window-title {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23ffffff'/%3E%3Cstop offset='.35' stop-color='%239296a3'/%3E%3Cstop offset='.6' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23555b6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M12 1 L14.8 9.2 L23 12 L14.8 14.8 L12 23 L9.2 14.8 L1 12 L9.2 9.2 Z' fill='url(%23s)' stroke='%23ffffff' stroke-width='.8'/%3E%3C/svg%3E") 12 12, grab;
+}
+
+.app-window .window-title:active {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 1 L14.8 9.2 L23 12 L14.8 14.8 L12 23 L9.2 14.8 L1 12 L9.2 9.2 Z' fill='%23d9dce5' stroke='%23ffffff' stroke-width='1'/%3E%3C/svg%3E") 12 12, grabbing;
+}
+
+
+/* 15. REUSABLE CHROME BUTTON */
+
+.chrome-button {
+    padding: 9px 16px;
+
+    border: none;
+    border-radius: 7px;
+
+    background:
+        linear-gradient(110deg,
+            #292f45,
+            #aab8d3,
+            #ffffff,
+            #737f9b,
+            #252c42);
+
+    color: #20263a;
+
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: bold;
+
+    box-shadow:
+        inset 0 1px 3px white,
+        0 3px 8px rgba(0,0,0,0.35);
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.chrome-button:hover {
+    filter: brightness(1.15);
+    transform: translateY(-2px);
+}
+
+
+/* 16. APP THEMES */
+
+.space-mail {
+    --space-accent: #d8b4ff;
+    --space-secondary: #8fcaff;
+    --space-background: #11182c;
+}
+
+.space-desktop {
+    --space-accent: #afcbea;
+    --space-secondary: #c7b5e2;
+    --space-background: #11182c;
+}
+
+.space-files {
+    --space-accent: #9296a3;
+    --space-secondary: #8d82a9;
+    --space-background: #11182c;
+}
+
+
+/* 17. COSMIC MAIL */
+
+.mail-app {
+    width: 100%;
+    font-family: "Space Grotesk", sans-serif;
+    color: #f5f0ff;
+}
+
+.mail-app h2 {
+    font-family: "Audiowide", sans-serif;
+    color: #e2c7ff;
+    margin-bottom: 8px;
+    text-shadow: 0 0 13px rgba(170,111,255,0.4);
+}
+
+.mail-app > p {
+    color: #d2c9ed;
+    font-size: 13px;
+}
+
+.mail-inbox {
+    margin-top: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.mail-inbox > p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #d9baff;
+    margin-bottom: 5px;
+}
+
+.mail-message {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+
+    padding: 13px 15px;
+
+    border: 1px solid rgba(208,195,255,0.25);
+    border-radius: 10px;
+
+    background:
+        linear-gradient(120deg,
+            rgba(49,47,82,0.98),
+            rgba(74,54,103,0.96),
+            rgba(37,58,89,0.98));
+
+    color: #ffffff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 12px;
+    text-align: left;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,0.25),
+        inset 0 1px 1px rgba(255,255,255,0.2);
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.mail-message span {
+    color: #ff9be5;
+    font-size: 17px;
+    text-shadow: 0 0 10px rgba(255,120,220,0.5);
+}
+
+.mail-message small {
+    display: block;
+    width: 100%;
+    margin-left: 26px;
+
+    color: #d1c8ed;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.mail-message:hover {
+    transform: translateX(4px);
+
+    background:
+        linear-gradient(120deg,
+            #594178,
+            #784a91,
+            #365d88);
+
+    box-shadow:
+        0 4px 18px rgba(184,61,156,0.25),
+        0 0 15px rgba(130,110,255,0.15);
+}
+
+.mail-footer {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 10px !important;
+    letter-spacing: 1px;
+    color: #cfc4e8 !important;
+}
+
+.mail-reading {
+    font-family: "Space Grotesk", sans-serif;
+    color: #f5f0ff;
+}
+
+.mail-reading h2 {
+    font-family: "Audiowide", sans-serif;
+    color: #e2c7ff;
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+.mail-reading p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #f1edff;
+}
+
+.mail-body {
+    margin: 22px 0;
+    line-height: 2 !important;
+    color: #f4efff;
+}
+
+.mail-back {
+    padding: 8px 13px;
+
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+
+    background:
+        linear-gradient(135deg,
+            #303651,
+            #8995b3,
+            #e9edff);
+
+    color: #20263a;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.mail-back:hover {
+    filter: brightness(1.15);
+    transform: translateX(-3px);
+}
+
+
+/* 18. PRIVATE DIARY */
+
+.diary-app {
+    position: relative;
+    width: 100%;
+    padding: 4px;
+
+    font-family: "Space Grotesk", sans-serif;
+    color: #f2edff;
+}
+
+.diary-app [hidden] {
+    display: none !important;
+}
+
+
+/* Diary password screen */
+
+#diary-auth {
+    width: 100%;
+    max-width: 340px;
+    margin: 30px auto;
+    padding: 28px 22px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(ellipse at 20% 0%,
+            rgba(166,112,255,0.22), transparent 50%),
+        linear-gradient(145deg,
+            #171b2d,
+            #292d49,
+            #17263e);
+
+    border: 1px solid rgba(211,220,255,0.25);
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,0.4),
+        inset 0 1px 2px rgba(255,255,255,0.25),
+        0 0 25px rgba(139,91,255,0.12);
+}
+
+#diary-auth h3 {
+    font-family: "Audiowide", sans-serif;
+    font-size: 16px;
+    color: #f1e6ff;
+    text-shadow: 0 0 12px rgba(182,130,255,0.55);
+}
+
+#diary-auth p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #d0c8e9;
+}
+
+#diary-auth input {
+    width: 100%;
+    padding: 12px 14px;
+
+    border: 1px solid rgba(208,219,255,0.35);
+    border-radius: 9px;
+
+    background:
+        linear-gradient(120deg,
+            #20273d,
+            #343d5c,
+            #252e48);
+
+    color: #ffffff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 12px;
+
+    outline: none;
+
+    box-shadow:
+        inset 0 3px 8px rgba(0,0,0,0.35),
+        0 2px 8px rgba(0,0,0,0.15);
+}
+
+#diary-auth input:focus {
+    border-color: #c5a2ff;
+
+    box-shadow:
+        inset 0 2px 5px rgba(0,0,0,0.3),
+        0 0 13px rgba(166,112,255,0.45);
+}
+
+#diary-auth input::placeholder {
+    color: #aeb5d1;
+}
+
+#diary-unlock {
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 10px;
+
+    background:
+        linear-gradient(110deg,
+            #424b6c,
+            #d5dff4,
+            #ffffff,
+            #a18acb,
+            #454c71);
+
+    color: #20263a;
+    font-family: "Audiowide", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+
+    box-shadow:
+        inset 0 1px 3px white,
+        0 4px 12px rgba(0,0,0,0.3);
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+#diary-unlock:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+#diary-auth-status {
+    min-height: 16px;
+    font-size: 11px;
+    color: #ff9be5;
+}
+
+
+/* Diary window */
+
+.app-window:has(.diary-app) {
+    width: 440px;
+    max-width: 92vw;
+    max-height: 78vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.app-window:has(.diary-app) .app-content {
+    overflow-y: auto;
+    min-height: 0;
+}
+
+
+/* Diary heading */
+
+.diary-heading {
+    padding: 4px 3px 15px;
+    margin-bottom: 16px;
+}
+
+.diary-heading h2 {
+    font-family: "Audiowide", sans-serif;
+    font-size: 18px;
+
+    background: var(--pop-gradient);
+    background-size: 200% auto;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    filter: drop-shadow(0 0 7px rgba(180,130,255,0.2));
+}
+
+.diary-heading p {
+    font-size: 11px;
+    letter-spacing: 0.4px;
+    color: #c5c0df;
+}
+
+
+/* Date badge */
+
+.diary-app .diary-date-chip {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 7px;
+
+    width: fit-content;
+    margin: 8px 0 14px;
+    padding: 7px 13px;
+
+    border: none;
+    border-radius: 20px;
+
+    background:
+        linear-gradient(110deg,
+            #252c42,
+            #aebbd4,
+            #ffffff,
+            #626e8a,
+            #b7a0d9,
+            #30394f);
+
+    box-shadow:
+        inset 0 1px 3px white,
+        0 4px 10px rgba(0,0,0,0.3);
+
+    color: #20263a;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+
+/* Diary layout */
+
+.diary-layout {
+    display: grid;
+    grid-template-columns: 125px minmax(0, 1fr);
+    gap: 12px;
+    min-height: 260px;
+}
+
+.diary-sidebar,
+.diary-editor {
+    position: relative;
+    min-width: 0;
+    padding: 11px;
+
+    border: 1px solid rgba(208,220,255,0.2);
+    border-radius: 13px;
+
+    background:
+        linear-gradient(145deg,
+            #1d2338,
+            #303653,
+            #1a2940);
+
+    box-shadow:
+        0 5px 16px rgba(0,0,0,0.25),
+        inset 0 1px 2px rgba(255,255,255,0.15);
+}
+
+.diary-sidebar {
+    background:
+        linear-gradient(160deg,
+            #252b43,
+            #343653,
+            #1b2942);
+}
+
+.diary-editor {
+    background:
+        linear-gradient(145deg,
+            #1c2339,
+            #292e4c,
+            #1a2b43);
+}
+
+
+/* Diary sidebar */
+
+.diary-sidebar-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+
+    font-family: "Audiowide", sans-serif;
+    font-size: 8px;
+    letter-spacing: 1px;
+    color: #e3d0ff;
+
+    margin-bottom: 12px;
+}
+
+#new-diary-note {
+    width: 25px;
+    height: 25px;
+
+    border: none;
+    border-radius: 50%;
+
+    background:
+        linear-gradient(135deg,
+            #303952,
+            #c4cfe6,
+            #ffffff,
+            #7785a3,
+            #303952);
+
+    color: #222940;
+    font-size: 17px;
+
+    box-shadow:
+        inset 0 1px 3px white,
+        0 3px 8px rgba(0,0,0,0.3);
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+#new-diary-note:hover {
+    transform: rotate(90deg);
+}
+
+
+/* Individual diary entries */
+
+.diary-note-item {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    padding: 9px 7px;
+    margin-bottom: 7px;
+
+    text-align: left;
+
+    border: 1px solid rgba(211,220,255,0.15);
+    border-radius: 9px;
+
+    background:
+        linear-gradient(120deg,
+            rgba(57,65,95,0.9),
+            rgba(38,47,75,0.95));
+
+    color: #eeeaff;
+    font-size: 10px;
+
+    overflow-wrap: anywhere;
+
+    box-shadow: inset 0 1px 1px rgba(255,255,255,0.15);
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.diary-note-item strong {
+    font-size: 10px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.diary-note-item small {
+    color: #c3c4df;
+    font-size: 8px;
+}
+
+.diary-note-item:hover {
+    transform: translateX(3px);
+
+    background:
+        linear-gradient(110deg,
+            #4b4c78,
+            #594879,
+            #34557a);
+}
+
+.diary-note-item.selected {
+    background:
+        linear-gradient(110deg,
+            #5a4a86,
+            #9a83c4,
+            #536c9b);
+
+    border-color: rgba(255,255,255,0.4);
+
+    box-shadow:
+        inset 0 1px 3px rgba(255,255,255,0.35),
+        0 4px 12px rgba(139,63,203,0.25);
+}
+
+.diary-note-item.selected strong {
+    color: #ffffff;
+}
+
+.diary-empty {
+    font-size: 10px;
+    color: #c4bddb;
+}
+
+
+/* Diary editor */
+
+#diary-note-title {
+    width: 100%;
+    padding: 10px 5px;
+
+    border: none;
+    border-bottom: 1px solid rgba(204,214,255,0.25);
+    border-radius: 5px;
+
+    background: rgba(12,17,34,0.3);
+
+    color: #f4eaff;
+    font-family: "Audiowide", sans-serif;
+    font-size: 12px;
+
+    outline: none;
+}
+
+#diary-note-title::placeholder {
+    color: #aaa9c9;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+}
+
+#diary-last-edited {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+
+    padding: 6px 10px;
+    margin: 8px 0 12px;
+
+    border: none;
+    border-radius: 20px;
+
+    background:
+        linear-gradient(110deg,
+            #292f46,
+            #b8c4dc,
+            #ffffff,
+            #77839f,
+            #c6b4e4);
+
+    color: #20263a;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+
+    box-shadow:
+        inset 0 1px 3px white,
+        0 3px 8px rgba(0,0,0,0.3);
+}
+
+#diary-note-body {
+    width: 100%;
+    min-height: 175px;
+
+    resize: vertical;
+    padding: 12px;
+
+    border: 1px solid rgba(208,219,255,0.2);
+    border-radius: 10px;
+
+    background:
+        repeating-linear-gradient(
+            transparent,
+            transparent 27px,
+            rgba(164,151,255,0.09) 28px
+        ),
+        rgba(12,17,34,0.75);
+
+    color: #f3efff;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 11px;
+    line-height: 2.5;
+
+    outline: none;
+
+    box-shadow:
+        inset 0 3px 8px rgba(0,0,0,0.3),
+        0 2px 7px rgba(93,67,201,0.08);
+}
+
+#diary-note-body::placeholder {
+    color: #aaa9c7;
+    font-style: italic;
+}
+
+#diary-note-body:focus,
+#diary-note-title:focus {
+    border-color: rgba(188,155,255,0.7);
+
+    box-shadow:
+        0 0 12px rgba(139,63,203,0.2);
+}
+
+#diary-save-status {
+    font-size: 9px;
+    color: #e0baff;
+    margin: 8px 0;
+}
+
+
+/* Diary action buttons */
+
+#delete-diary-note,
+#diary-lock {
+    padding: 8px 12px;
+
+    border: none;
+    border-radius: 20px;
+
+    background:
+        linear-gradient(110deg,
+            #292f46,
+            #b8c4dc,
+            #ffffff,
+            #c5b4e4,
+            #77839f);
+
+    color: #20263a;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+
+    box-shadow:
+        inset 0 1px 3px white,
+        0 3px 8px rgba(0,0,0,0.3);
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#delete-diary-note:hover,
+#diary-lock:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.12);
+}
+
+#diary-lock {
+    display: block;
+    margin: 13px auto 0;
+}
+
+
+/* Empty diary */
+
+#diary-welcome {
+    text-align: center;
+    padding: 45px 8px;
+
+    border-radius: 10px;
+
+    background:
+        radial-gradient(ellipse at center,
+            rgba(144,110,255,0.13),
+            transparent 70%);
+}
+
+#diary-welcome::before {
+    content: "✧";
+    display: block;
+    font-size: 27px;
+    color: #e5caff;
+    margin-bottom: 10px;
+
+    text-shadow: 0 0 15px #b77aff;
+}
+
+#diary-welcome h3 {
+    font-family: "Audiowide", sans-serif;
+    font-size: 12px;
+    color: #eadbff;
+}
+
+#diary-welcome p {
+    font-size: 10px;
+    color: #c5bddf;
+}
+
+.diary-footer {
+    text-align: center;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #d5c5f3;
+    margin-top: 13px;
+}
+
+.diary-footer::before {
+    content: "✧ ";
+}
+
+.diary-footer::after {
+    content: " ✧";
+}
+
+
+/* 19. DIARY DELETE CONFIRMATION */
+
+.diary-delete-popup {
+    position: absolute;
+    inset: 0;
+    z-index: 999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px;
+    border-radius: inherit;
+
+    background: rgba(8,10,25,0.78);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.diary-delete-card {
+    width: 100%;
+    max-width: 270px;
+    box-sizing: border-box;
+
+    padding: 23px 18px;
+    text-align: center;
+
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 17px;
+
+    background:
+        linear-gradient(135deg,
+            #252c42,
+            #aab6d0,
+            #edf1ff,
+            #8a82a9,
+            #343b54);
+
+    box-shadow:
+        inset 0 2px 5px white,
+        0 10px 35px rgba(0,0,0,0.55);
+}
+
+.diary-delete-star {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 8px;
+
+    text-shadow: 0 0 15px #c18bff;
+}
+
+.diary-delete-card h3 {
+    font-family: "Audiowide", sans-serif;
+    font-size: 13px;
+    color: #20263a;
+}
+
+.diary-delete-card p {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #30344b;
+    margin: 12px 0 18px;
+}
+
+.diary-delete-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.diary-delete-actions button {
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.diary-keep-button {
+    background:
+        linear-gradient(110deg,
+            #252c42,
+            #d9e0f1,
+            #ffffff,
+            #777f9b);
+
+    color: #20263a;
+}
+
+.diary-confirm-delete {
+    background:
+        linear-gradient(110deg,
+            #713ba0,
+            #e17dbb,
+            #5d43c9);
+
+    color: white;
+}
+
+.diary-delete-actions button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+}
+
+
+/* 20. HIDDEN FILES — SECRET POPUP */
+
+.app-window:has(.secret-popup) {
+    isolation: isolate;
+}
+
+.secret-popup {
+    position: absolute;
+    inset: 0;
+    z-index: 999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 18px;
+    border-radius: inherit;
+
+    background: rgba(8,10,25,0.78);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.secret-card {
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+    max-width: 290px;
+    box-sizing: border-box;
+
+    padding: 25px 20px;
+    text-align: center;
+
+    border: 1px solid rgba(255,255,255,0.45);
+    border-radius: 18px;
+
+    background:
+        linear-gradient(135deg,
+            #252c42 0%,
+            #aebbd4 20%,
+            #f8faff 35%,
+            #5a6682 52%,
+            #d7c0ed 70%,
+            #30394f 100%);
+
+    box-shadow:
+        inset 0 2px 5px white,
+        inset 0 -4px 10px rgba(0,0,0,0.3),
+        0 12px 40px rgba(0,0,0,0.6),
+        0 0 35px rgba(164,90,255,0.3);
+}
+
+.secret-card::before {
+    content: "";
+    position: absolute;
+    inset: -100%;
+
+    background:
+        linear-gradient(115deg,
+            transparent 35%,
+            rgba(255,255,255,0.65) 45%,
+            rgba(255,180,240,0.35) 48%,
+            rgba(150,190,255,0.4) 52%,
+            transparent 60%);
+
+    animation: secretChromeShine 6s ease-in-out infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes secretChromeShine {
+    from {
+        transform: translateX(-15%);
+    }
+
+    to {
+        transform: translateX(15%);
+    }
+}
+
+.secret-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.secret-star {
+    font-size: 32px;
+    color: #ffffff;
+    margin-bottom: 12px;
+
+    text-shadow:
+        0 0 5px white,
+        0 0 12px #e7a5ff,
+        0 0 25px #a77aff;
+
+    animation: secretStarPulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes secretStarPulse {
+    from {
+        transform: scale(1);
+        filter: brightness(1);
+    }
+
+    to {
+        transform: scale(1.2);
+        filter: brightness(1.5);
+    }
+}
+
+.secret-card h3 {
+    font-family: "Audiowide", sans-serif;
+    font-size: 15px;
+    color: #252b42;
+    margin: 0 0 15px;
+}
+
+.secret-card p {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #30364d;
+    margin: 0 0 22px;
+}
+
+.close-secret {
+    width: 100%;
+    padding: 11px 14px;
+
+    border: none;
+    border-radius: 25px;
+
+    background:
+        linear-gradient(110deg,
+            #252c42,
+            #b9c5dc,
+            #ffffff,
+            #a1adc7,
+            #292f46);
+
+    color: #20263a;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+
+    box-shadow:
+        inset 0 1px 3px white,
+        0 4px 12px rgba(0,0,0,0.35);
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.close-secret:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.12);
+}
+
+
+/* 21. RESPONSIVE ADJUSTMENTS */
+
+@media (max-width: 600px) {
+
+    .desktop-header {
+        padding: 0 12px;
+    }
+
+    .system-name {
+        font-size: 11px;
+    }
+
+    .system-status {
+        font-size: 8px;
+    }
+
+    .desktop-icons {
+        top: 75px;
+        left: 8px;
+        gap: 12px;
+    }
+
+    .desktop-icon {
+        width: 78px;
+        font-size: 10px;
+    }
+
+    .icon-image {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+    }
+
+    .welcome-content {
+        padding: 35px 15px;
+    }
+
+    .welcome-content h1 {
+        font-size: 19px;
+    }
+
+    .app-window {
+        left: 8%;
+        width: 84%;
+    }
+
+    .start-menu {
+        width: 220px;
+    }
+
+    .diary-layout {
+        grid-template-columns: 105px minmax(0,1fr);
+        gap: 7px;
+    }
+
+    .diary-sidebar,
+    .diary-editor {
+        padding: 7px;
+    }
+
+    .desktop::before {
+        width: 90vw;
+        height: 90vw;
+        top: 20%;
+        right: -42%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .app-window:has(.diary-app) {
+        max-height: 82vh;
+    }
+
+    .diary-layout {
+        grid-template-columns: 95px minmax(0,1fr);
+    }
+
+    .diary-sidebar,
+    .diary-editor {
+        padding: 6px;
+    }
+
+    #diary-note-body {
+        min-height: 150px;
+    }
+}
